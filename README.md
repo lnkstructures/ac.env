@@ -1,6 +1,6 @@
 # ac.env
 Plateforme académique
-# Dans ton dépôt GitHub, à la racine
+# Dependences
 mkdir .devcontainer
 // .devcontainer/devcontainer.json
 {
